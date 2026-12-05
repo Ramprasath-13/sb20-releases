@@ -1,0 +1,24 @@
+{
+ "version": "0.19.1",
+ "proto": 10,
+ "notes": "Monsters are easier (E and D much easier), health comes back in a gate, slower blows and fire. GATES IN MATCHES: about 2 minutes in, 2-3 gates of random rank open on the map, each in its rank's colour (on the map and compass). Clear one for a gun, level 2-3 helmet and vest and healing; if nobody clears it in 5 minutes it breaks and monsters come out (bots fight them).",
+ "size": 138728192,
+ "sha256": "38cead822f941657a67d1dc6ed60359d9697a9ba464af4193ea7aff1b43dded4",
+ "parts": [
+  {
+   "name": "SB20-0.19.1.p1",
+   "size": 47185920,
+   "sha256": "05fb765170576d648740cfe478ffc84fa8c6e58b8d46360d0fe0d6b07e95bfc4"
+  },
+  {
+   "name": "SB20-0.19.1.p2",
+   "size": 47185920,
+   "sha256": "f3c285d964f650ab42391e06a298599a8f9717b80ea5a2fe27030d47b07e987d"
+  },
+  {
+   "name": "SB20-0.19.1.p3",
+   "size": 44356352,
+   "sha256": "ace346dfd0299ef05db937d98ceec30f6e482a0c217c804a203b3877e8cb3c40"
+  }
+ ]
+}
