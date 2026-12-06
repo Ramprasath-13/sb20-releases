@@ -1,0 +1,24 @@
+{
+ "version": "0.19.5",
+ "proto": 11,
+ "notes": "The material yards have real shapes: stacks of cement bags, steel beams and precast floor slabs instead of plain boxes.",
+ "size": 139373368,
+ "sha256": "a47d80ef85d3c2cb8391fdd3c43da7a953cbdb076f95128e102b34e0cb932a18",
+ "parts": [
+  {
+   "name": "SB20-0.19.5.p1",
+   "size": 47185920,
+   "sha256": "9da5e7c8060254164b5b6524a48c1441f1bba19658188edc185e29a0ddbb7644"
+  },
+  {
+   "name": "SB20-0.19.5.p2",
+   "size": 47185920,
+   "sha256": "f3c285d964f650ab42391e06a298599a8f9717b80ea5a2fe27030d47b07e987d"
+  },
+  {
+   "name": "SB20-0.19.5.p3",
+   "size": 45001528,
+   "sha256": "464378b772ef9ed0f88900f99c3682e3259b2aa955b8d92cfcab925bb54c3dec"
+  }
+ ]
+}
