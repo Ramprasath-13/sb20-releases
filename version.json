@@ -1,0 +1,24 @@
+{
+ "version": "0.20.3",
+ "proto": 11,
+ "notes": "TEAM DEATHMATCH: you come back properly after going down (no result window in the way), a big BACK IN countdown, a score and timer bar at the top like PUBG, and a points table (hold P): kills and deaths for all 20 players.",
+ "size": 139385240,
+ "sha256": "4357a2d6b69629ab4fb865546ee5c3d6e52604e16ab60a1708e4624dc5099906",
+ "parts": [
+  {
+   "name": "SB20-0.20.3.p1",
+   "size": 47185920,
+   "sha256": "6404f2aa9b413d4763b61ec09184422e57be778bfb9595f3995e23ff76e60a3c"
+  },
+  {
+   "name": "SB20-0.20.3.p2",
+   "size": 47185920,
+   "sha256": "f3c285d964f650ab42391e06a298599a8f9717b80ea5a2fe27030d47b07e987d"
+  },
+  {
+   "name": "SB20-0.20.3.p3",
+   "size": 45013400,
+   "sha256": "77c8a73254b84628b930cffa1609b6ed8e050b03e65917798f18f7e67c0dcecd"
+  }
+ ]
+}
